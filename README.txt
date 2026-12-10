@@ -1,4 +1,4 @@
-LUXVISION AI | CORREDOR CUYO · DEMOSTRACIÓN COMERCIAL
+LuxLEasing | CORREDOR CUYO · DEMOSTRACIÓN COMERCIAL
 ===================================================
 1. Descomprimí el ZIP. Abrí index.html en Chrome o Edge con Internet para probar.
 2. Para GitHub Pages: creá un repositorio NUEVO (ej. aconcagua-demo), subí el contenido de esta carpeta a la raíz (index.html, style.css, app.js, datasets.js y carpeta data). Settings > Pages > Deploy from a branch > main / (root) > Save. El URL lo informa GitHub. No reemplaza el visor anterior.
@@ -7,3 +7,5 @@ LUXVISION AI | CORREDOR CUYO · DEMOSTRACIÓN COMERCIAL
 5. Los 2.811 registros DNV provienen del Anexo III IF-2026-17764394, pp. 818–838. Son registros de 2024, no activos únicos ni estado actual. Capas temáticas se superponen. Se preservan códigos originales; no se interpreta el diccionario DNV. La planilla tiene 331 filas dentro del intervalo de progresivas 1012,31–1054,59; eso no demuestra cobertura de la nueva Variante Palmira. No se recortó ni fusionó el inventario DNV.
 6. Palmira: selección por nombre de ruta en el visor anterior (index del 04/12/2026): 7 tramos, 73 luminarias (Observacio contiene Palmira), 126 señales, 72 obras con ruta asignada, 147 referencias, más 3 obras sin ruta asignada cercanas a la traza (menos de 0,001 grados; capa separada para revisar). Los 7 tramos suman 72,73 km según atributos, no longitud oficial de eje: podría incluir calzadas distintas. No se asumió fecha de captura ni se inventaron estados. No incluye automáticamente elementos no identificados como Palmira. Verificar antes de presentar.
 7. No es un sistema de gestión operativo ni un visor oficial. No guarda ediciones, no gestiona usuarios ni certifica inspecciones. Para uso comercial, confirmar autorización para publicar capas propias y datos, derechos de imágenes y seguridad de datos. GitHub Pages normalmente es público: no subir información confidencial. Usar repositorio independiente o demo local para reunión.
+
+8. Simbología Palmira: paleta original del 04/12/2026, señales cuadradas por tipo, luminarias circulares por tecnología, obras por tipo, ruta discontinua por estado, referencias violetas. Selector de estado/rodamiento y leyenda dinámica. DNV sin cambios.
